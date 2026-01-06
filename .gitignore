@@ -1,0 +1,23 @@
+# Local user configuration (never commit)
+version.env
+
+# Local build/download/work dirs
+cache/
+work/
+out/
+archive/
+
+# Temporary dirs/files
+tmp/
+*.tmp
+
+# Logs (local only)
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.bak
